@@ -136,6 +136,7 @@ exports.deleteAll = (req, res) => {
         });
 };
 
+
 // find all active Client, basado en el atributo status vamos a buscar que solo los clientes activos
 exports.findAllStatus = (req, res) => {
     Cliente.findAll({ where: { status: true } })
